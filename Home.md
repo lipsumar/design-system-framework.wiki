@@ -4,7 +4,7 @@ _First of all, the name sucks. It's probably not even a framework per say. Anyho
 
 ## Documentation
 
-* **General structure** [in progress]  
+* **[General structure](https://github.com/lipsumar/design-system-framework/wiki/General-structure)**  
   A general description of the various parts of the app and how they're supposed to work.
 * **DSF API** [upcoming]  
   Methods exposed by the `dsf` object. This object is available to all parts of the app.
