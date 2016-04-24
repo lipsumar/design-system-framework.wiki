@@ -1,28 +1,31 @@
 ## General
 
+### `dsf.init([configFile,]callback)`
+Initialize DFS with user config. 
+
 ### `dsf.start()`  
 Returns: _void_  
 Starts DSF (shocking, I know). DSF will load local components (from `config.components-path`), external components (from `config.external-components`) and start watching files.
 
-### `dsf.getOptions()`  
+### `dsf.getConfig()`  
 Returns: _Object_  
-Returns the config as defined for the whole project (from `options.json`). To get Component specific config, see `Component.config`
+Returns the config as defined for the whole project (from `config.json`). To get Component specific config, see `Component.config`
 
 ## Base
 
-### `dsf.getBaseCss()`  
+### `dsf.getBaseCss(callback)`  
 Returns: _String_  
 Returns all CSS from components defined as "base" in `config.base.css`
 
 ## Components
 
-### `dsf.getComponent()`  
+### `dsf.getComponents()`  
 Returns: _Array of Component_  
 Returns all components.
 
-### `dsf.getComponent(componentId)`  
-Returns: _Component_  
-Returns a single component.
+### `dsf.getComponent(componentId[,callback])`  
+Returns: _Component_ or _void_   
+Returns a single component. Async if called with a callback. If called without a callback you must be sure the component is loaded.
 
 
 ## Events
