@@ -8,6 +8,6 @@ _First of all, the name sucks. It's probably not even a framework per say. Anyho
   A general description of the various parts of the app and how they're supposed to work.
 * **[DSF API](https://github.com/lipsumar/design-system-framework/wiki/DSF-API)**   
   Methods exposed by the `dsf` object. This object is available to all parts of the app.
-* **[options.json](https://github.com/lipsumar/design-system-framework/wiki/options.json)**   
-  The config file for DSF (name is currently too broad, will definitely change)
+* **[config.json](https://github.com/lipsumar/design-system-framework/wiki/config.json)**   
+  The config file for DSF (name is currently too broad, will probably change)
 
