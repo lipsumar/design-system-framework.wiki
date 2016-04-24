@@ -1,6 +1,6 @@
-You can configure DSF via a file called `options.json` at the root of your project.
+You can configure DSF via a file called `config.json` at the root of your project.
 
-Each component can override this configuration with its own local `options.json`.
+Each component can override this configuration with its own local `config.json`.
 
 ### `components-path`
 
@@ -87,5 +87,5 @@ The components must be defined via `components-path` or `external-components`
     "css": "less"
   }
 }
-// note: only Less is supported at the moment
+// note: only "less" and "sass" are supported at the moment
 ```
