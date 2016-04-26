@@ -5,10 +5,10 @@
 
 ## Planned features for v1.0
 
+### Plugin support
+Gulp or similar.
 ### functional "watch"
 creating/editing new components should be picked up by dsf and the UI refreshed accordingly
-### functional LESS/SASS support
-Maybe not the @import. tbd
 ### dynamic "lipsum vars"
 {{vars}} are populated with lipsum content.
 ### dynamic docs
