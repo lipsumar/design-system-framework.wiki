@@ -6,17 +6,23 @@
 ## Planned features for v1.0
 
 ### Plugin support
-Gulp or similar.
+Gulp and "DSF plugins". A DSF plugin can add functionalities to DFS (to the API, server and UI)
+
 ### functional "watch"
 creating/editing new components should be picked up by dsf and the UI refreshed accordingly
-### dynamic "lipsum vars"
+
+### dynamic "lipsum vars" (via plugin)
 {{vars}} are populated with lipsum content.
+
 ### dynamic docs
-docs are rendered in the UI: code & md doc.
-(also generate standalone static doc?)
+* docs are rendered in the UI: code & markdown doc (via plugin)
+* export a standalone static styleguide (via plugin)
+
 ### transpile solution
-even a basic one, make it possible to transpile to something usable by wordpress or a popular server-side non-js template engine
+even a basic one, make it possible to transpile to something usable by wordpress or a popular server-side non-js template engine (via plugin)
+
 ### modifiers
-handle component modifiers (in BEM terms). tbd.
+handle component modifiers (in BEM terms). tbd; plugin ?
+
 ### CLI tool
 helper to launch server, kickstart a component, (other idea?)
