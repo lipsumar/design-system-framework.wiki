@@ -25,4 +25,4 @@ even a basic one, make it possible to transpile to something usable by wordpress
 handle component modifiers (in BEM terms). tbd; plugin ?
 
 ### CLI tool
-helper to launch server, kickstart a component, (other idea?)
+helper to launch server, kickstart a component, install a plugin (other idea?)
