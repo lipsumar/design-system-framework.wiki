@@ -5,16 +5,16 @@
 
 ## Planned features for v1.0
 
-### Plugin support
+### Plugin support `0.4`
 Gulp and "DSF plugins". A DSF plugin can add functionalities to DFS (to the API, server and UI)
 
-### functional "watch"
+### functional "watch" `0.5`
 creating/editing new components should be picked up by dsf and the UI refreshed accordingly
 
 ### dynamic "lipsum vars" (via plugin)
 {{vars}} are populated with lipsum content.
 
-### dynamic docs
+### dynamic docs `0.4`
 * docs are rendered in the UI: code & markdown doc (via plugin)
 * export a standalone static styleguide (via plugin)
 
