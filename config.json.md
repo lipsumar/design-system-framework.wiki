@@ -63,7 +63,7 @@ The path to a directory containing **a single** component.
 }
 ```
 
-### glob
+### `glob`
 
 This is how you tell DSF how to find different resource types inside each component folder.
 
@@ -138,7 +138,7 @@ Process files using Gulp plugins. More configuration to come.
 }
 ```
 
-### Plugins
+### `plugins`
 
 Specify DSF plugins to use (npm modules).
 
