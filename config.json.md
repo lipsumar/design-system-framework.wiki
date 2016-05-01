@@ -2,17 +2,52 @@ You can configure DSF via a file called `config.json` at the root of your projec
 
 Each component can override this configuration with its own local `config.json`.
 
+## Example
+
+```json
+{
+  "components-path": "Components/",
+  "process": {
+    "css": [
+      "gulp-sass",
+      "gulp-clean-css"
+    ],
+    "html": [
+      "gulp-lipsum-vars"
+    ]
+  },
+  "glob": {
+    "css": "*.{css,sass}",
+    "html": "*.html",
+    "js": "*.js",
+    "doc": "doc.md"
+  },
+  "external-components": {
+    "normalize.css": {
+      "component-path": "./node_modules/normalize.css/"
+    }
+  },
+  "base": {
+    "css": [
+      "normalize.css",
+      "Base"
+    ]
+  },
+  "plugins": [
+    "./node_modules/dsf-export-static"
+  ]
+}
+```
+
 ### `components-path`
 
 **Default**: `"Components/"`
 
-The path to a directory containing your components.
-
-**Example**:
+The path to a directory containing **multiple** components.
 
 ```json
 {
-	"components-path": "src/components"
+  "components-path": "src/components"
 }
 ```
 
@@ -22,32 +57,42 @@ The path to a directory containing your components.
 
 The path to a directory containing **a single** component.
 
-**Example**:
-
 ```json
 {
-	"component-path": "node_modules/normalize.css/"
+  "component-path": "node_modules/normalize.css/"
 }
 ```
 
+### glob
+
+This is how you tell DSF how to find different resource types inside each component folder.
+
+```json
+{
+  "glob": {
+    "css": "*.{css,sass}",
+    "html": "*.html",
+    "js": "*.js",
+    "doc": "doc.md"
+  }
+}
+```
 
 ### `external-components`
 
 **Default**: _none_
 
-An object containing other components, such as a CSS reset or framework.
+Additional components out of `components-main`, such as a CSS reset, framework or components from other repositories.
 
 The key is the name of the component (whatever you like) and the value is the same configuration as this one.
 
-**Example**:
-
 ```json
 {
-	"external-components": {
-		"normalize.css": {
-			"component-path": "node_modules/normalize.css/"
-		}
-	}
+  "external-components": {
+    "normalize.css": {
+      "component-path": "node_modules/normalize.css/"
+    }
+  }
 }
 ```
 
@@ -63,8 +108,6 @@ An object containing a `css` and `js` keys. The value is an array of component n
 
 The components must be defined via `components-path` or `external-components`
 
-**Example**:
-
 ```json
 {
 	"base":{
@@ -77,15 +120,31 @@ The components must be defined via `components-path` or `external-components`
 ```
 
 
-### `preprocessor.css`
+### `process`
 
-**Example**:
+Process files using Gulp plugins. More configuration to come.
 
 ```json
 {
-  "preprocessor": {
-    "css": "less"
+  "process": {
+    "css": [
+      "gulp-less",
+      "gulp-clean-css"
+    ],
+    "html": [
+      "gulp-lipsum-vars"
+    ]
   }
 }
-// note: only "less" and "sass" are supported at the moment
 ```
+
+### Plugins
+
+Specify DSF plugins to use (npm modules).
+
+```json
+  "plugins": [
+    "dsf-export-static"
+  ]
+```
+Learn more about the [plugins](https://github.com/lipsumar/design-system-framework/wiki/Plugins).
