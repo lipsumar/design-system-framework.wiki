@@ -24,13 +24,13 @@ DSF handles each type of resources type separately.
 
 ## UI Plugins
 
-Currently known as "Inspector plugins". The inspector is the lower area of the UI. It is meant to be the home of useful plugins. The inspector is linked to the current component shown in the UI. It can be used for all sorts of things: documentation, todos, code analyser, accessibility analyser.
+Currently known as "Inspector plugins". The inspector is the lower area of the UI. It is meant to be the home of useful plugins. The inspector is linked to the current component shown in the UI. It can be used for all sorts of things: documentation, todos, code analyser, accessibility analyser, ...
 
-The API is not final yet but you can take a look at the directory `plugins/` where the native plugins are. `dsf-doc` is very simple.
+Because these plugins live in the front-end, they can use much richer interfaces than CLI tools. And because they have a nodeJS counter-part, they can implement virtually anything: from persistent storage to deployment to even help Skynet destroy humanity _(wait, what are we doing here again?)_
 
-Because these plugins live in the front-end, they can use much richer interfaces than CLI tool. And because they have a nodeJS counter-part, they can leverage the full power of node to do virtually anything.
+For instance, I'm currently developing a plugin that allows to specify a URL returning a JSON and pipe the values directly through the components, live in the UI. The point is to test components with actual values as soon as possible. Imagine being able to plug actual posts from a website you're re-designing.
 
-For instance, I'm currently developing a plugin that allows to specify a URL returning a JSON and pipe the values directly through the components. Live in the UI. The point is to test components with actual values as soon as possible. 
+The API is not final yet but you can take a look at the directory `plugins/` where the native plugins are. `dsf-doc` is very simple. Look into **DSF plugins** for the nodeJS part.
 
 
 ## DSF Plugins
