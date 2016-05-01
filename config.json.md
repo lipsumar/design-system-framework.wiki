@@ -7,15 +7,6 @@ Each component can override this configuration with its own local `config.json`.
 ```json
 {
   "components-path": "Components/",
-  "process": {
-    "css": [
-      "gulp-sass",
-      "gulp-clean-css"
-    ],
-    "html": [
-      "gulp-lipsum-vars"
-    ]
-  },
   "glob": {
     "css": "*.{css,sass}",
     "html": "*.html",
@@ -31,6 +22,15 @@ Each component can override this configuration with its own local `config.json`.
     "css": [
       "normalize.css",
       "Base"
+    ]
+  },
+  "process": {
+    "css": [
+      "gulp-sass",
+      "gulp-clean-css"
+    ],
+    "html": [
+      "gulp-lipsum-vars"
     ]
   },
   "plugins": [
