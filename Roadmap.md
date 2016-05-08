@@ -1,6 +1,6 @@
-## [Next steps](https://github.com/lipsumar/design-system-framework/milestones)
+## Next steps
 
-* 0.3.0
+See [milestones](https://github.com/lipsumar/design-system-framework/milestones)
 
 
 ## Planned features for v1.0
