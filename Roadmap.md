@@ -11,7 +11,7 @@ Gulp and "DSF plugins". A DSF plugin can add functionalities to DFS (to the API,
 ### functional "watch" `0.5`
 creating/editing new components should be picked up by dsf and the UI refreshed accordingly
 
-### dynamic "lipsum vars" (via [gulp-lipsum-vars](https://github.com/lipsumar/gulp-lipsum-vars))
+### dynamic "lipsum vars" (via [`gulp-lipsum-vars`](https://github.com/lipsumar/gulp-lipsum-vars))
 {{vars}} are populated with lipsum content.
 
 ### dynamic docs `0.4`
@@ -21,8 +21,9 @@ creating/editing new components should be picked up by dsf and the UI refreshed 
 ### transpile solution
 even a basic one, make it possible to transpile to something usable by wordpress or a popular server-side non-js template engine (via plugin)
 
-### modifiers
-handle component modifiers (in BEM terms). tbd; plugin ?
+### modifiers `0.5.6 - partial`
+handle component modifiers (in BEM terms).  
+partial support in 0.5.6, needs a plugin to register the variations (DSF doesn't decide how to separate variations in files, you do)
 
 ### CLI tool
 helper to launch server, kickstart a component, install a plugin (other idea?)
